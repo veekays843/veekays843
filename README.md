@@ -1,9 +1,11 @@
 # Vitalis Kavhinga
 
-**Software Engineer · Enterprise Systems**
-Java · Spring Boot · PostgreSQL · Vue · TypeScript
+**Software Engineer · Enterprise Systems · AI Engineering**
+Java · Spring Boot · PostgreSQL · Vue · React · TypeScript · LLM integration
 
 I build business software: procurement, property and lease management, recruitment, and multi-tenant SaaS platforms. Most of my work automates processes that companies in Zimbabwe still run on paper, spreadsheets and WhatsApp: purchase requisitions, approvals, rent ledgers, hiring pipelines.
+
+I also build AI into products where it earns its place: CV parsing and candidate scoring with language models, OCR pipelines, and prompt design that keeps outputs predictable, with redaction, caching, rate limits and a deterministic fallback when the model fails.
 
 I care about the parts that make business systems trustworthy: tenant isolation enforced by the database, ledgers that are never edited in place, audit trails on every state change, and tests that run against a real PostgreSQL.
 
@@ -14,7 +16,8 @@ Based in Harare, Zimbabwe. Open to software engineering roles, on-site or remote
 | Area | Tools |
 |---|---|
 | Backend | Java 21, Spring Boot 3, Spring Security, Spring Data JPA, Flyway · also Laravel (PHP) and FastAPI (Python) |
-| Frontend | Vue 3, React, Next.js, TypeScript, Tailwind CSS, Inertia.js |
+| Frontend | Vue 3, React, Next.js, TypeScript, Tailwind CSS, shadcn-vue, Inertia.js, progressive web apps · Flutter for mobile |
+| AI engineering | LLM API integration, prompt design for structured JSON output, response validation and retries, versioned prompts with audit logging, PII redaction before model calls, caching, rate limiting, deterministic fallbacks, OCR |
 | Data | PostgreSQL (row-level security, migrations, query design), Supabase |
 | Testing | JUnit 5, Testcontainers, PHPUnit, pytest, Vitest |
 | Delivery | Docker, Docker Compose, GitHub Actions, Linux VPS, Vercel |
@@ -37,7 +40,12 @@ Based in Harare, Zimbabwe. Open to software engineering roles, on-site or remote
 - **Design first.** Architecture notes and decision records before code; requirements traced to modules.
 - **Make the database guard the data.** Constraints, row-level security and append-only ledgers, not just application checks.
 - **Test what matters.** Business rules get unit tests; persistence and tenant isolation get integration tests against PostgreSQL.
-- **Use AI deliberately.** I use AI coding agents to move faster on my commercial products. I own the design, review every change and verify behaviour with tests. The code in my public repositories is code I can walk through line by line.
+- **Treat AI as a component, not magic.** Low temperature, structured prompts, validated outputs, and a rule-based fallback so the product still works when the model does not.
+- **Use AI deliberately in delivery.** I use AI coding agents to move faster on my commercial products. I own the design, review every change and verify behaviour with tests. The code in my public repositories is code I can walk through line by line.
+
+## Education
+
+Diploma in Software Engineering, TelOne Centre for Learning, Harare.
 
 ## Contact
 
